@@ -5,6 +5,8 @@
 
 ---
 
+**Tous les skills AVIZEN sont publics et totalement gratuits, ici sur GitHub.**
+
 ## C'est quoi ?
 
 AVIZEN est un skill pour Claude qui répond à vos avis Google à votre place, avec vos règles.
