@@ -52,10 +52,18 @@ Il vous rend ensuite un bloc « RÉGLAGES AVIZEN » à coller dans Paramètres >
 
 *Les exemples ci-dessus sont des maquettes (noms et restaurants fictifs).*
 
-## Le contenu du dépôt
+## Les skills AVIZEN
 
-- [`avizen/SKILL.md`](avizen/SKILL.md) : le skill lui-même (les consignes données à Claude).
-- [`avizen.zip`](avizen.zip) : le même skill, prêt à importer dans Claude.
+| Skill | À écrire dans Claude | Ce qu'il fait | Fichier à importer |
+| --- | --- | --- | --- |
+| AVIZEN (avis) | `AVIZEN` | Répond à vos avis Google, garde les délicats pour vous | [`avizen.zip`](avizen.zip) |
+| AVIZEN Fiche | `AVIZEN Fiche` | Audite votre fiche Google et prépare les corrections (description, catégories, services, jours fériés) | [`avizen-fiche.zip`](avizen-fiche.zip) |
+| AVIZEN Social | `AVIZEN Social` | Prépare vos publications de la semaine, en brouillon | [`avizen-social.zip`](avizen-social.zip) |
+| AVIZEN SEO | `AVIZEN SEO` | Explique comment on vous trouve sur Google et prépare des articles | [`avizen-seo.zip`](avizen-seo.zip) |
+
+Chaque skill s'importe de la même façon (étape 5 ci-dessus). Aucun ne publie ni ne modifie rien sans votre accord.
+
+Les consignes de chaque skill sont lisibles en clair dans son dossier (`avizen/SKILL.md`, `avizen-fiche/SKILL.md`…).
 
 ## Licence
 
